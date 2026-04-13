@@ -1,0 +1,150 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* FUNDO DA PÁGINA */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #4e54c8, #8f94fb);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* TELA PRINCIPAL */
+.tela-principal {
+    width: 100%;
+    max-width: 600px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* CONTEÚDO INTERNO */
+.conteudos {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* TÍTULO */
+h1 {
+    text-align: center;
+    color: #4e54c8;
+    font-size: 32px;
+}
+
+/* TEXTO CENTRAL */
+.centro {
+    text-align: center;
+    font-size: 16px;
+    color: #555;
+}
+
+/* BLOCO DA QUESTÃO */
+.questoes {
+    margin-top: 10px;
+}
+
+.questao {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* NÚMERO DA QUESTÃO */
+#numQuestao {
+    font-size: 22px;
+    font-weight: bold;
+    color: #4e54c8;
+}
+
+/* PERGUNTA */
+#pergunta {
+    font-size: 20px;
+    color: #333;
+}
+
+/* CORPO DAS ALTERNATIVAS */
+.corpo {
+    margin-top: 15px;
+}
+
+/* LISTA */
+#alternativas {
+    list-style-position: inside;
+}
+
+/* ALTERNATIVAS */
+.resposta {
+    background-color: #f2f2f2;
+    margin-bottom: 12px;
+    padding: 12px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* HOVER */
+.resposta:hover {
+    background-color: #4e54c8;
+    color: #ffffff;
+    transform: translateX(5px);
+}
+
+/* ALTERNATIVA BLOQUEADA (para seu JS) */
+.bloqueado {
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+/* RODAPÉ */
+.tela-principal > .centro {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #777;
+}
+
+#aviso {
+    text-align: center;
+    font-size: 16px;
+    color: #555;
+}
+
+/* CLASSE PARA OCULTAR ELEMENTOS */
+.oculto {
+    display: none;
+}
+
+/* ESTILO DA CAIXA DE AVISO FINAL */
+.caixa-ok {
+    background-color: #e6f7ee;      /* verde bem claro */
+    border: 1px solid #34c38f;       /* verde sucesso */
+    color: #1f7a55;                  /* verde escuro para leitura */
+    padding: 18px 22px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 500;
+    max-width: 500px;
+    margin: 30px auto;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(52, 195, 143, 0.25);
+    animation: aparecer 0.5s ease;
+}
+
+/* ANIMAÇÃO DE APARECER DA CAIXA DE AVISO FINAL */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

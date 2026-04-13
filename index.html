@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="image/favicon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Quiz Dudu</title>
+</head>
+<body>
+    <div class="tela-principal">
+        <div class="conteudos">
+
+            <h1>Quiz Dudu</h1>
+
+            <div class="centro" id="instrucoes">
+                Leia e marque a resposta correta.
+            </div>
+
+            <div class="questoes">
+                <header class="questao">
+                    <span id="numQuestao"></span>
+                    <h2 id="pergunta"></h2>
+                </header>
+            </div>
+
+            <div class="corpo">
+                <ol type="A" id="alternativas">
+                    <li id="a" value="1A" class="resposta" onclick="verificarSeAcertou(this, this)"></li>
+                    <li id="b" value="1A" class="resposta" onclick="verificarSeAcertou(this, this)"></li>
+                    <li id="c" value="1A" class="resposta" onclick="verificarSeAcertou(this, this)"></li>
+                </ol>
+            </div>
+
+            <div id="aviso">Questão <span id="numero"></span> de <span id="total"></span></div>
+        </div>
+
+        <div class="centro">Desenvolvido por Dudu &copy; 2025</div>
+
+        <script src="index.js"></script>
+
+    </div>
+</body>
+</html>
